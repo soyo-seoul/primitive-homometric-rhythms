@@ -3,5 +3,5 @@ message: "Please cite soyo-seoul with the exact version and release URL."
 title: "Primitive homometric rhythms with different local distance counts"
 authors:
   - name: "soyo-seoul"
-version: "1.1.0"
+version: "1.1.1"
 repository-code: "https://github.com/soyo-seoul/primitive-homometric-rhythms"

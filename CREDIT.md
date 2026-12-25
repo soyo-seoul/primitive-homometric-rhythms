@@ -37,5 +37,12 @@ The SHA-256 below refers to the LF version of H5.py in the release ZIP.
     4c06a524dc9e7c7454d7ea7c5cc7d950dbb736184c9f90bd27a7957d4a942ac2
 
 The H5 construction uses the classical reflected direct-sum mechanism
-cited above. This extension has not received a separate literature review
-or external peer review.
+cited above.
+
+## v1.1.1 · Catalogue comparison
+
+After v1.1.0, soyo-seoul commissioned a separate AI-assisted literature
+review. Gemini Neon High and Claude Opus 5.6 High independently supplied
+catalogue checks (catalogue_neon.py and catalogue_opus.py respectively).
+Codex ran the checks and compiled [the comparison](PRIOR_ART.md).
+There has been no external human peer review. We make no priority claim.

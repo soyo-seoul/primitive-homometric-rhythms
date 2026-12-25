@@ -1,6 +1,8 @@
 # Primitive homometric rhythms with different local distance counts
 
-**[soyo-seoul](https://github.com/soyo-seoul)** · MUS-002 · v1.1.0
+**[soyo-seoul](https://github.com/soyo-seoul)** · MUS-002 · v1.1.1
+
+[Prior art and reproducible catalogue comparison](PRIOR_ART.md) · Earlier catalogues contain individual witnesses. The exact length classification is the focus here.
 
 **[Exact length theorem](H5.md)** · With all three gap sizes required, primitive pairs with equal gap histograms, equal pairwise distances counted with multiplicities, equal sums of local counts and different local count distributions exist exactly at **26 and every length from 28 onward**. The number of onsets may vary. Run python H5.py for the finite part and interpolation table.
 
@@ -58,5 +60,5 @@ python demo.py to regenerate the three music files in place.
 ## Cite
 
 **soyo-seoul**, *Primitive homometric rhythms with different local distance
-counts*, MUS-002, [v1.1.0](https://github.com/soyo-seoul/primitive-homometric-rhythms/releases/tag/v1.1.0).
+counts*, MUS-002, [v1.1.1](https://github.com/soyo-seoul/primitive-homometric-rhythms/releases/tag/v1.1.1).
 Please retain the original references and specify the exact version used.
