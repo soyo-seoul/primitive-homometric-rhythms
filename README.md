@@ -1,6 +1,10 @@
 # Primitive homometric rhythms with different local distance counts
 
-**[soyo-seoul](https://github.com/soyo-seoul)** · MUS-002 · v1.0.0
+**[soyo-seoul](https://github.com/soyo-seoul)** · MUS-002 · v1.1.0
+
+**[Exact length theorem](H5.md)** · With all three gap sizes required, primitive pairs with equal gap histograms, equal pairwise distances counted with multiplicities, equal sums of local counts and different local count distributions exist exactly at **26 and every length from 28 onward**. The number of onsets may vary. Run python H5.py for the finite part and interpolation table.
+
+## Fixed onset count construction
 
 For every integer **m ≥ 12**, there are two m-onset rhythms on **3m pulses**
 with all gaps 2, 3 and 4, no repeating subcycle, and identical counts of
@@ -54,5 +58,5 @@ python demo.py to regenerate the three music files in place.
 ## Cite
 
 **soyo-seoul**, *Primitive homometric rhythms with different local distance
-counts*, MUS-002, [v1.0.0](https://github.com/soyo-seoul/primitive-homometric-rhythms/releases/tag/v1.0.0).
+counts*, MUS-002, [v1.1.0](https://github.com/soyo-seoul/primitive-homometric-rhythms/releases/tag/v1.1.0).
 Please retain the original references and specify the exact version used.

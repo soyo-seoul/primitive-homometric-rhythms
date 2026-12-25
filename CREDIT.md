@@ -23,3 +23,19 @@ formulas, supplied the short witnesses, wrote the programs and research
 note, and generated the audio examples. The restricted orbit count was
 added by Codex after those reviews and checked on small primes.
 These are AI-assisted checks without external human peer review.
+
+## v1.1.0 · Exact lengths
+
+The project owner requested the general-length extension. Codex constructed
+the H5 witnesses and interpolation argument. Claude Opus 5.6 High and
+Gemini Neon High supplied independent checkers and reviewed each other's
+reasoning. The proof was edited from the Claude review. Both checkers
+use the same input words. A manual transcription objection was reconciled
+against the staged file using the Gemini checker's explicit gap sums.
+The SHA-256 below refers to the LF version of H5.py in the release ZIP.
+
+    4c06a524dc9e7c7454d7ea7c5cc7d950dbb736184c9f90bd27a7957d4a942ac2
+
+The H5 construction uses the classical reflected direct-sum mechanism
+cited above. This extension has not received a separate literature review
+or external peer review.
